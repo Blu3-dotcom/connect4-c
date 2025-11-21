@@ -1,0 +1,17 @@
+# Build artifacts
+*.o
+*.obj
+*.exe
+connect4
+main.exe
+
+# VSCode artifacts: keep source files, ignore compiled artifacts
+.vscode/*.o
+.vscode/*.exe
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/workspace
+*.code-workspace
